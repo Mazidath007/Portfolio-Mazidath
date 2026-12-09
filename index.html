@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mazidath Bakary — SEO Local, Contenu & Marketing Digital</title>
+  <meta name="description" content="J'aide les marques, artisans et entreprises locales à gagner en visibilité et en clients grâce au SEO local, à la création de contenu et à l'IA." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Mazidath Bakary — SEO Local, Contenu & Marketing Digital" />
+  <meta property="og:description" content="SEO local, création de contenu éditorial et visuels IA pour marques, artisans et entreprises locales." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0B0C10;
+      --surface: #13161E;
+      --surface-elevated: #1A1E29;
+      --ink: #F4F1EA;
+      --ink-muted: #A6A39B;
+      --gold: #D4AF37;
+      --gold-light: #E9CE77;
+      --gold-dim: rgba(212, 175, 55, 0.14);
+      --border: rgba(212, 175, 55, 0.24);
+      --border-subtle: rgba(244, 241, 234, 0.1);
+      --radius: 16px;
+      --shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      background-image: radial-gradient(circle at 80% 10%, rgba(212, 175, 55, 0.08), transparent 45%);
+    }
+
+    body.lightbox-open { overflow: hidden; }
+
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', serif;
+      line-height: 1.2;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 12, 16, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .brand span { color: var(--gold); font-weight: 500; }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .nav-links a:hover { color: var(--gold-light); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #0B0C10;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.22);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.35);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+      background: var(--gold-dim);
+    }
+
+    .hero {
+      padding: 84px 0 64px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      background: var(--gold-dim);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 4.3vw, 3.5rem);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      color: var(--gold-light);
+      font-style: italic;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--ink-muted);
+      max-width: 590px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .hero-card, .card, .project-card, .contact-panel, .timeline-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .hero-card {
+      border-color: var(--border);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-list { display: grid; gap: 18px; }
+    .stat-item {
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .stat-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.65rem;
+      color: var(--gold-light);
+    }
+    .stat-label { font-size: 0.86rem; color: var(--ink-muted); }
+
+    section { padding: 72px 0; }
+
+    .section-header {
+      max-width: 660px;
+      margin-bottom: 40px;
+    }
+
+    .section-tag {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+      margin-bottom: 12px;
+    }
+
+    .section-header p { color: var(--ink-muted); }
+
+    .about-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-box p {
+      color: var(--ink-muted);
+      font-size: 1.02rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 26px;
+    }
+
+    .card { padding: 30px; }
+    .card:hover, .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-dim);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+    .card p { color: var(--ink-muted); font-size: 0.93rem; margin-bottom: 16px; }
+
+    .benefit-line {
+      font-size: 0.85rem;
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      font-size: 0.78rem;
+      padding: 5px 11px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      color: var(--ink);
+    }
+
+    .project-card {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1A1E29 0%, #0D0F15 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      cursor: zoom-in;
+      color: transparent;
+    }
+
+    .project-media img.is-top {
+      object-position: top center;
+    }
+
+    .project-media img:focus-visible {
+      outline: 2px solid var(--gold-light);
+      outline-offset: -2px;
+    }
+
+    .project-card:hover .project-media img {
+      transform: scale(1.03);
+    }
+
+    .project-type-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 2;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(11, 12, 16, 0.82);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-light);
+      font-weight: 600;
+      pointer-events: none;
+    }
+
+    .project-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .project-body h3 { font-size: 1.3rem; margin-bottom: 10px; }
+    .project-body p {
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .result-pill {
+      align-self: flex-start;
+      display: inline-block;
+      padding: 6px 12px;
+      background: var(--gold-dim);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.8rem;
+      border-radius: 8px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(7, 8, 12, 0.9);
+      backdrop-filter: blur(10px);
+    }
+
+    .lightbox.is-open {
+      display: flex;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: 920px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .lightbox-content img {
+      display: block;
+      max-width: 100%;
+      max-height: 75vh;
+      margin: 0 auto;
+      border-radius: 10px;
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      margin-top: 14px;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 20px;
+      right: 24px;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--gold-light);
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: all 0.2s ease;
+    }
+
+    .lightbox-close:hover {
+      background: var(--gold-dim);
+      transform: scale(1.06);
+    }
+
+    .timeline-card { padding: 28px; }
+    .timeline-item {
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .timeline-item:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .timeline-item h3 {
+      font-size: 1.18rem;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+    .timeline-item p {
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+    }
+
+    .tools-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .tool-pill {
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .social-link {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .social-link:hover {
+      background: var(--gold-dim);
+      transform: translateY(-2px);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-panel { padding: 32px; }
+    .contact-panel h3 { font-size: 1.45rem; margin-bottom: 12px; }
+    .contact-panel p { color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 16px; }
+
+    .email-highlight {
+      display: inline-block;
+      color: var(--gold-light);
+      font-weight: 600;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 2px;
+      margin-bottom: 12px;
+    }
+
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-elevated);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-control:focus { border-color: var(--gold); }
+    textarea.form-control { min-height: 115px; resize: vertical; }
+
+    .form-status {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--gold-light);
+      min-height: 20px;
+    }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+    .filter-btn {
+      padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface-elevated); color: var(--ink); cursor: pointer; font-size: 0.85rem;
+    }
+    .filter-btn.active { background: var(--gold-dim); border-color: var(--gold); color: var(--gold-light); }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.4fr 0.6fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .about-media img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-subtle);
+    }
+
+    @media (max-width: 960px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
+      border-top: 1px solid var(--border-subtle);
+      padding: 34px 0;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 960px) {
+      .hero, .grid-3, .grid-2, .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+    .view-case {
+      align-self: flex-start;
+      color: var(--gold-light);
+      border-color: var(--gold);
+    }
+    .view-case:hover span { transform: translateX(4px); }
+    .view-case span { display: inline-block; transition: transform .2s; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Mazidath <span>BAKARY</span></a>
+      <nav class="nav-links">
+        <a href="#a-propos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#outils">Outils</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary">Me contacter</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <span class="badge">Consultante Marketing Digital & SEO Local</span>
+        <h1>J'aide les marques, artisans et entreprises locales à gagner en <em>visibilité</em> et en clients.</h1>
+        <p>Optimisation Google Business Profile, création de contenus éditoriaux et visuels (y compris assistés par IA) pour transformer votre présence en ligne en résultats concrets.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Demander un audit gratuit</a>
+          <a href="#services" class="btn btn-outline">Découvrir mes services</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="stat-list">
+          <div class="stat-item">
+            <div class="stat-num">SEO Local</div>
+            <div class="stat-label">Fiches Google Business Profile, citations locales & référencement géolocalisé</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">5 800+</div>
+            <div class="stat-label">Abonnés fédérés en croissance organique sur communauté Facebook</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">Contenu & IA</div>
+            <div class="stat-label">Newsletters Substack, vidéos courtes TikTok & créations visuelles assistées par IA</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="a-propos" class="container">
+      <div class="section-header">
+        <span class="section-tag">À propos</span>
+        <h2>Une approche concrète et orientée résultats</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="./assets/images/A Propos.jpg" alt="Mazidath BAKARY — Consultante Marketing Digital, SEO Local et Créatrice de Contenu" loading="lazy" />
+        </div>
+        <div class="about-box">
+          <p>Passionnée par le marketing digital, le SEO local (Google Business Profile) et la création de contenu, j'accompagne les entrepreneurs, artisans et marques dans le développement de leur visibilité en ligne. De l'optimisation chirurgicale de fiches Google Business Profile à la création d'univers visuels et éditoriaux percutants — incluant la direction artistique et les visuels assistés par IA —, je conçois des solutions concrètes et orientées résultats.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences" class="container">
+      <div class="section-header">
+        <span class="section-tag">Compétences</span>
+        <h2>Trois pôles complémentaires pour votre croissance</h2>
+        <p>Des compétences techniques, éditoriales et créatives mobilisées selon vos objectifs.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <h3>Marketing & SEO</h3>
+          <p>Stratégies d'acquisition et référencement pour capter une audience locale et qualifiée.</p>
+          <div class="tag-list">
+            <span class="tag">Marketing digital</span>
+            <span class="tag">SEO naturel</span>
+            <span class="tag">SEO local</span>
+            <span class="tag">Google Business Profile</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">02</div>
+          <h3>Contenu & Community</h3>
+          <p>Rédaction et animation de communauté pour bâtir une présence engageante et régulière.</p>
+          <div class="tag-list">
+            <span class="tag">Création de contenu</span>
+            <span class="tag">Community management</span>
+            <span class="tag">Rédaction web</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">03</div>
+          <h3>Création & IA</h3>
+          <p>Production visuelle et web moderne intégrant l'intelligence artificielle appliquée au marketing.</p>
+          <div class="tag-list">
+            <span class="tag">Création graphique</span>
+            <span class="tag">IA appliquée au marketing</span>
+            <span class="tag">Création de sites web</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <div class="section-header">
+        <span class="section-tag">Services</span>
+        <h2>Des offres claires et ciblées</h2>
+        <p>Chaque accompagnement vise un impact mesurable sur votre visibilité et votre acquisition.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">📍</div>
+          <h3>SEO local</h3>
+          <p>Optimisation de fiches Google Business Profile, citations locales et référencement géolocalisé.</p>
+          <div class="benefit-line">Bénéfice : plus de visibilité locale et plus de clients.</div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">✍️</div>
+          <h3>Création de contenu</h3>
+          <p>Articles, posts réseaux sociaux, newsletters et visuels pour engager votre audience.</p>
+          <div class="benefit-line">Bénéfice : une marque cohérente et mémorable.</div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">📈</div>
+          <h3>Marketing digital</h3>
+          <p>Stratégie, campagnes et analyse de performance pour attirer des prospects qualifiés.</p>
+          <div class="benefit-line">Bénéfice : des résultats mesurables.</div>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="realisations" class="container">
+      <div class="section-header">
+        <span class="section-tag">Réalisations</span>
+        <h2>Des projets concrets, des résultats mesurables</h2>
+        <p>Création éditoriale, identité visuelle assistée par IA et croissance organique de communauté.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="editorial">Contenu & Éditorial</button>
+        <button class="filter-btn" data-filter="creation-ia">Création & IA</button>
+        <button class="filter-btn" data-filter="communaute">Community & Croissance</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="editorial">
+          <div class="project-media">
+            <img src="./assets/images/Edition.png" alt="Newsletter & Article Éditorial Substack — Gastronomie Béninoise" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-type-badge">Contenu & Éditorial</span>
+            <h3>Newsletter & Article Éditorial Substack — Gastronomie Béninoise</h3>
+            <p>Conception, rédaction et illustration de l'article sur les saveurs de la cuisine béninoise.</p>
+            <div class="tag-list">
+              <span class="tag">Substack</span>
+              <span class="tag">Rédaction web</span>
+              <span class="tag">Storytelling</span>
+            </div>
+            <button class="btn btn-outline btn-sm view-case" data-title="Newsletter & Article Éditorial Substack — Gastronomie Béninoise" data-category="Contenu & Éditorial" data-context="Conception, rédaction et illustration de l'article sur les saveurs de la cuisine béninoise." data-actions="Rédaction, mise en page, illustrations" data-impact="Newsletter illustrée publiée" data-img="./assets/images/Edition.png">Voir l'étude de cas <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="creation-ia">
+          <div class="project-media">
+            <img src="./assets/images/Bureau.png" alt="Identité Visuelle, Mascotte & Vidéos TikTok — BUREAU+" loading="lazy" class="is-top" />
+          </div>
+          <div class="project-body">
+            <span class="project-type-badge">Création & IA</span>
+            <h3>Identité Visuelle, Mascotte & Vidéos TikTok — BUREAU+</h3>
+            <p>Mascotte castor sur mesure, visuels d'offres dont le Pack Éclosion et vidéos courtes sur TikTok @bureauplus3.</p>
+            <div class="tag-list">
+              <span class="tag">TikTok</span>
+              <span class="tag">CapCut</span>
+              <span class="tag">IA générative</span>
+            </div>
+            <button class="btn btn-outline btn-sm view-case" data-title="Identité Visuelle, Mascotte & Vidéos TikTok — BUREAU+" data-category="Création & IA" data-context="Mascotte castor sur mesure, visuels d'offres dont le Pack Éclosion et vidéos courtes sur TikTok @bureauplus3." data-actions="Direction artistique, création graphique, montage vidéo" data-impact="Identité visuelle cohérente et contenus TikTok" data-img="./assets/images/Bureau.png">Voir l'étude de cas <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="communaute">
+          <div class="project-media">
+            <img src="./assets/images/Croissance.png" alt="Croissance Organique & Communauté — +5 800 Abonnés" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-type-badge">Community & Croissance</span>
+            <h3>Croissance Organique & Communauté — +5 800 Abonnés</h3>
+            <p>Développement et animation d'une audience de 5,8 K followers sur Facebook « Atinukè Bakary » autour de la création digitale.</p>
+            <div class="tag-list">
+              <span class="tag">Facebook</span>
+              <span class="tag">Community management</span>
+              <span class="tag">Stratégie éditoriale</span>
+            </div>
+            <button class="btn btn-outline btn-sm view-case" data-title="Croissance Organique & Communauté — +5 800 Abonnés" data-category="Community & Croissance" data-context="Développement et animation d'une audience de 5,8 K followers sur Facebook « Atinukè Bakary » autour de la création digitale." data-actions="Animation, stratégie éditoriale, création de contenu" data-impact="5 800+ abonnés organiques" data-img="./assets/images/Croissance.png">Voir l'étude de cas <span>→</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="parcours" class="container">
+      <div class="grid-2">
+        <div>
+          <div class="section-header" style="margin-bottom: 24px;">
+            <span class="section-tag">Parcours</span>
+            <h2>Expériences, formation & langues</h2>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-item">
+              <h3>Stage actuellement chez BUREAU+</h3>
+              <p>Stage en cours chez BUREAU+ : accompagnement sur la visibilité digitale, la création de contenus, les visuels et les offres locales (dont le Pack Éclosion).</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Formation — Centre de Formation Professionnelle Le Savoir-Faire</h3>
+              <p>Formation en création de site et marketing digital.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Langues</h3>
+              <p>Français (langue de travail principale), allemand (niveau A1).</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="outils">
+          <div class="section-header" style="margin-bottom: 24px;">
+            <span class="section-tag">Outils</span>
+            <h2>Stack & environnements maîtrisés</h2>
+          </div>
+          <div class="timeline-card">
+            <p style="color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 20px;">
+              Des outils dédiés au référencement local, à la production graphique, au montage vidéo, à l'édition et à l'IA générative.
+            </p>
+            <div class="tools-grid">
+              <span class="tool-pill">Google Business Profile</span>
+              <span class="tool-pill">Canva</span>
+              <span class="tool-pill">CapCut</span>
+              <span class="tool-pill">Substack</span>
+              <span class="tool-pill">Meta Business Suite</span>
+              <span class="tool-pill">LinkedIn</span>
+              <span class="tool-pill">TikTok Studio</span>
+              <span class="tool-pill">Notion</span>
+              <span class="tool-pill">Outils IA dédiés</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2>Discutons de votre projet</h2>
+        <p>Demandez un audit gratuit ou échangez directement autour de vos besoins en SEO local et création de contenu.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h3>Coordonnées & Réseaux</h3>
+          <p>Écrivez-moi directement ou retrouvez mes publications sur mes différents canaux :</p>
+          <a href="mailto:mazidath@bureauplus.eu" class="email-highlight">mazidath@bureauplus.eu</a>
+          <div class="social-row">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="social-link">TikTok</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">Instagram</a>
+            <a href="https://substack.com" target="_blank" rel="noopener noreferrer" class="social-link">Substack</a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-link">Facebook</a>
+          </div>
+        </div>
+
+        <form id="audit-form" class="contact-panel" action="https://formspree.io/f/xnpvnabd" method="POST">
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Votre nom complet" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="vous@exemple.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="besoin">Type de besoin</label>
+            <select id="besoin" name="besoin" class="form-control" required>
+              <option value="" disabled selected>Choisissez un besoin</option>
+              <option value="Audit Google Business Profile / SEO Local">Audit Google Business Profile / SEO Local</option>
+              <option value="Création de contenu & Visuels IA">Création de contenu & Visuels IA</option>
+              <option value="Accompagnement marketing global">Accompagnement marketing global</option>
+              <option value="Autre demande">Autre demande</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Décrivez votre projet, votre activité ou votre fiche Google Business Profile..." required></textarea>
+          </div>
+
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Demander un audit gratuit</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu agrandi du projet">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Fermer l'aperçu">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <div id="case-modal" class="lightbox" role="dialog" aria-modal="true" aria-label="Étude de cas">
+    <button type="button" id="case-close" class="lightbox-close" aria-label="Fermer">&times;</button>
+    <div class="lightbox-content">
+      <img id="case-img" src="" alt="" />
+      <h3 id="case-title"></h3>
+      <p id="case-category"></p>
+      <p id="case-context"></p>
+      <p id="case-actions"></p>
+      <p id="case-impact"></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      © 2026 Mazidath BAKARY — Tous droits réservés.
+    </div>
+  </footer>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+    const projectImages = document.querySelectorAll('.project-media img');
+
+    function openLightbox(src, alt) {
+      lightboxImg.src = src;
+      lightboxImg.alt = alt;
+      lightboxCaption.textContent = alt;
+      lightbox.classList.add('is-open');
+      document.body.classList.add('lightbox-open');
+      lightboxClose.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('is-open');
+      document.body.classList.remove('lightbox-open');
+      lightboxImg.src = '';
+    }
+
+    projectImages.forEach((img) => {
+      img.addEventListener('click', () => {
+        openLightbox(img.currentSrc || img.src, img.alt);
+      });
+
+      img.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(img.currentSrc || img.src, img.alt);
+        }
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('is-open')) {
+        closeLightbox();
+      }
+    });
+
+    const form = document.getElementById("audit-form");
+    const statusEl = document.getElementById("form-status");
+
+    if (form && statusEl) {
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const formData = new FormData(form);
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Envoi en cours...";
+        }
+
+        statusEl.style.display = "none";
+        statusEl.textContent = "";
+
+        try {
+          const response = await fetch(form.action, {
+            method: "POST",
+            body: formData,
+            headers: {
+              "Accept": "application/json"
+            }
+          });
+
+          if (response.ok) {
+            form.reset();
+            statusEl.textContent = "Merci ! Votre demande d'audit a bien été envoyée. Je vous réponds sous 24 à 48 h.";
+            statusEl.style.display = "block";
+          } else {
+            statusEl.textContent = "Une erreur est survenue lors de l'envoi. Vous pouvez aussi m'écrire directement à mazidath@bureauplus.eu.";
+            statusEl.style.display = "block";
+          }
+        } catch (error) {
+          statusEl.textContent = "Impossible d'envoyer le formulaire pour le moment. Vérifiez votre connexion ou écrivez à mazidath@bureauplus.eu.";
+          statusEl.style.display = "block";
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Demander un audit gratuit";
+          }
+        }
+      });
+    }
+
+    // Filters
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        cards.forEach(c => {
+          c.style.display = (f === 'all' || c.dataset.category === f) ? '' : 'none';
+        });
+      });
+    });
+
+    // Case modal
+    const caseModal = document.getElementById('case-modal');
+    const caseClose = document.getElementById('case-close');
+    document.querySelectorAll('.view-case').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('case-img').src = btn.dataset.img;
+        document.getElementById('case-img').alt = btn.dataset.title;
+        document.getElementById('case-title').textContent = btn.dataset.title;
+        document.getElementById('case-category').textContent = btn.dataset.category;
+        document.getElementById('case-context').textContent = 'Contexte : ' + btn.dataset.context;
+        document.getElementById('case-actions').textContent = 'Actions : ' + btn.dataset.actions;
+        document.getElementById('case-impact').textContent = 'Impact : ' + btn.dataset.impact;
+        caseModal.classList.add('is-open');
+        document.body.classList.add('lightbox-open');
+      });
+    });
+    caseClose.addEventListener('click', () => {
+      caseModal.classList.remove('is-open');
+      document.body.classList.remove('lightbox-open');
+    });
+    caseModal.addEventListener('click', (e) => {
+      if (e.target === caseModal) {
+        caseModal.classList.remove('is-open');
+        document.body.classList.remove('lightbox-open');
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && caseModal.classList.contains('is-open')) {
+        caseModal.classList.remove('is-open');
+        document.body.classList.remove('lightbox-open');
+      }
+    });
+  </script>
+
+</body>
+</html>
